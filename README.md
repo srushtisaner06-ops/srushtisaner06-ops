@@ -1,101 +1,169 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="The Srushti Chronicles" />
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1200&color=B99A55&center=true&vCenter=true&width=650&lines=Welcome+to+the+Court+of+Code;Turning+curiosity+into+creation;One+commit+closer+to+my+kingdom" alt="Animated introduction" />
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=srushtisaner06-ops&label=Visitors%20to%20Elfhame&color=536b40&style=flat-square" alt="Profile views" />
+  <img src="assets/elfhame.png" alt="Original illustrated interpretation of Jude Duarte, Cardan Greenbriar and Vivi in Elfhame" width="100%" />
+  <img src="assets/title.svg" alt="Srushti Saner — The Court of Code" width="100%" />
+  <img src="assets/royal-typing.gif" alt="Not born with magic. Built my own. Turning curiosity into creation. One commit closer to my kingdom." width="100%" />
+  <img src="https://komarev.com/ghpvc/?username=srushtisaner06-ops&amp;label=Visitors%20to%20Elfhame&amp;color=536b40&amp;style=flat-square" alt="Visitors to Elfhame (third-party view counter)" />
 </div>
 
-## ♛ The Royal Index
+<p align="center">
+  <a href="#the-mortal">The Mortal</a> · <a href="#the-court">The Court</a> · <a href="#the-arsenal">The Arsenal</a> · <a href="#the-kingdoms">The Kingdoms</a> · <a href="#chronicles-of-conquest">Chronicles</a> · <a href="#the-royal-treasury">Treasury</a> · <a href="#the-serpent-of-elfhame">Serpent</a>
+</p>
 
-[The Mortal](#the-mortal) · [The Arsenal](#the-arsenal) · [The Kingdoms](#the-kingdoms) · [Chronicles](#chronicles) · [Treasury](#treasury) · [Serpent](#serpent) · [Correspondence](#correspondence)
+<img src="assets/arrow-flight.gif" width="100%" alt="An ornate golden arrow flies across the archive and strikes a royal seal" />
 
-<img src="assets/divider.svg" width="100%" alt="" />
+## The Mortal
 
-<a name="the-mortal"></a>
-## I. The Mortal Behind the Screen
+> *Not born with magic. Built my own.*
 
-> Not born with magic. Built my own.
-
-I am **Srushti Saner**, an aspiring developer at **VIT Pune**, exploring technology through curiosity, creativity and hands-on projects. Inspired by Jude Duarte, I believe that determination can be more powerful than magic.
+I am **Srushti Saner**, a developer and CSE (AI) student at **VIT Pune**. I enjoy solving problems, building meaningful technology and exploring the space between creativity and engineering. Jude Duarte's determination is the inspiration behind this archive.
 
 <details>
-<summary>❦ Unseal the royal dossier</summary>
+<summary><b>✦ Break Jude's seal — open the mortal dossier</b></summary>
 
-- **Realm:** Software development and problem-solving
-- **Current pursuits:** Building projects and strengthening my programming foundations
+<br />
+
+<div align="center">
+  <img src="assets/jude-duarte.png" width="44%" alt="Original illustrated portrait of Jude Duarte, holding a sword against a thorned gold frame" />
+</div>
+
+**The mortal behind the code**
+
+- **Realm:** Software development, AI and problem-solving
+- **Currently exploring:** Data structures, algorithms, web development and practical AI projects
 - **Weapons of choice:** Python, C, C++, JavaScript
-- **Quest:** Turn ideas into meaningful technology
+- **Quest:** Turn curiosity into things that matter.
 
 </details>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<a name="the-arsenal"></a>
-## II. The Arsenal
+## The Court
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,html,css,arduino,git,github&theme=dark&perline=5" alt="Technology stack" />
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<a name="the-kingdoms"></a>
-## III. The Kingdoms I've Built
-
-| Kingdom | Royal dossier |
-| :--- | :--- |
-| [WildGuardAI](https://github.com/srushtisaner06-ops/WildGuardAI) | A project from my latest development chapter. |
-| [KisanMitra](https://github.com/srushtisaner06-ops/kisanmitra) | A platform for farmers to access crop prices, weather, schemes and recommendations. |
-| [Resume Builder](https://github.com/srushtisaner06-ops/resume_) | A web application for creating structured professional resumes. |
-| [Competitive Programming](https://github.com/srushtisaner06-ops/cp-srushti) | My programming practice repository. |
+Three characters, three paths through my archive. Open a seal to explore.
 
 <details>
-<summary>⚔ The AlumniConnect dossier</summary>
+<summary><b>⚔ Jude Duarte · The Mortal Blade</b></summary>
 
-A collaborative project involving a C++ engine. My responsibilities include JSON parsing and serialization, alumni record structure and loading, and binary search.
+Determination over destiny. This is the path of building, learning and persevering.
+
+- [Explore my development arsenal](#the-arsenal)
+- [See the projects I have built](#the-kingdoms)
 
 </details>
 
-[Explore all repositories](https://github.com/srushtisaner06-ops?tab=repositories)
+<details>
+<summary><b>♛ Cardan Greenbriar · The Crown</b></summary>
+
+The royal records: the work, the wins, and the milestones along the way.
+
+- [Read the chronicles](#chronicles-of-conquest)
+- [Unlock the treasury](#the-royal-treasury)
+
+</details>
+
+<details>
+<summary><b>❧ Vivienne · The Wild Path</b></summary>
+
+For curiosity, exploration and things that do not fit neatly into a single category.
+
+- [Follow my public repositories](https://github.com/srushtisaner06-ops?tab=repositories)
+- [Watch the contribution serpent](#the-serpent-of-elfhame)
+
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<a name="chronicles"></a>
-## IV. Chronicles of Conquest
+## The Arsenal
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=srushtisaner06-ops&show_icons=true&bg_color=0D110E&title_color=B99A55&text_color=E5D9BE&icon_color=B99A55&border_color=655736" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srushtisaner06-ops&layout=compact&bg_color=0D110E&title_color=B99A55&text_color=E5D9BE&border_color=655736" alt="Most used languages" />
-  <br/>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=srushtisaner06-ops&bg_color=0D110E&color=E5D9BE&line=B99A55&point=8FA66A&area=true&hide_border=true" alt="Activity graph" />
+  <img src="assets/arsenal.svg" width="100%" alt="Programming: Python, C, C++, JavaScript; Web and data: HTML, CSS, React, MySQL; Tools: Git, GitHub, Arduino, Flask" />
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<details>
+<summary><b>Open the armoury</b></summary>
 
-<a name="treasury"></a>
-## V. The Royal Treasury
+- **Programming:** Python, C, C++, JavaScript
+- **Web:** HTML, CSS, React, Flask
+- **Data and tools:** MySQL, Git, GitHub, Arduino
+- **Learning:** AI/ML workflows, algorithms, practical software development
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=srushtisaner06-ops&theme=gruvbox&no-frame=true&no-bg=true&column=4&margin-w=8&margin-h=8" alt="GitHub trophies" />
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<a name="serpent"></a>
-## VI. The Serpent of Elfhame
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/srushtisaner06-ops/srushtisaner06-ops/output/serpent.svg" alt="Animated contribution snake" />
-</div>
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<a name="correspondence"></a>
-## VII. Royal Correspondence
+## The Kingdoms
+
+A collection of practical projects, experiments and challenges.
+
+| Project | Royal dossier |
+| :--- | :--- |
+| **Blood Traceability** | A healthcare-focused traceability project exploring how blood units can be tracked through their journey. |
+| **[WildGuardAI](https://github.com/srushtisaner06-ops/WildGuardAI)** | Wildfire-risk prediction project combining satellite-derived environmental indices, terrain and weather data. |
+| **[KisanMitra](https://github.com/srushtisaner06-ops/kisanmitra)** | A digital platform for agricultural information and farmer support. |
+| **AlumniConnect** | Collaborative project involving a C++ engine and alumni record management. |
+| **[Resume Builder](https://github.com/srushtisaner06-ops/resume_)** | A web application for structured professional resumes. |
+| **[Competitive Programming](https://github.com/srushtisaner06-ops/cp-srushti)** | My algorithm and programming practice archive. |
+
+<details>
+<summary><b>🩸 Unseal the Blood Traceability dossier</b></summary>
+
+**Domain:** Healthcare technology and traceability.
+
+**Focus:** Building a system around following blood units through their journey and making traceability information easier to access.
+
+<!-- Add your actual repository link, specific implementation, features and technology stack here. -->
+
+</details>
+
+<details>
+<summary><b>🌲 Unseal the WildGuardAI dossier</b></summary>
+
+Working with satellite-derived data such as NDVI, NDMI and land surface temperature, alongside terrain, weather and historical fire information, to explore wildfire risk prediction.
+
+[Explore WildGuardAI →](https://github.com/srushtisaner06-ops/WildGuardAI)
+
+</details>
+
+<details>
+<summary><b>⚔ Unseal the AlumniConnect dossier</b></summary>
+
+A collaborative C++ project involving JSON parsing and serialization, alumni record structure, data loading and binary search.
+
+</details>
+
+[Browse the complete archive →](https://github.com/srushtisaner06-ops?tab=repositories)
+
+<img src="assets/arrow-flight.gif" width="100%" alt="A golden arrow travels towards a crowned seal" />
+
+## Chronicles of Conquest
+
+<a href="https://github.com/srushtisaner06-ops"><img src="assets/generated/chronicles.svg" width="100%" alt="GitHub activity statistics; updated by GitHub Actions" /></a>
+
+<img src="assets/generated/languages.svg" width="100%" alt="Primary languages across owned public non-fork repositories" />
+
+<a href="https://github.com/srushtisaner06-ops"><img src="assets/generated/activity.svg" width="100%" alt="Weekly contributions across the past year" /></a>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## The Royal Treasury
+
+<img src="assets/generated/treasury.svg" width="100%" alt="Custom royal milestone cards based on repository and contribution metrics" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## The Serpent of Elfhame
+
+<img src="assets/generated/serpent.svg" width="100%" alt="Contribution serpent generated from GitHub activity" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Royal Correspondence
+
+<p align="center">
+  <a href="https://github.com/srushtisaner06-ops">GitHub</a> · <a href="https://github.com/srushtisaner06-ops?tab=repositories">Repositories</a>
+  <!-- Restore your existing LinkedIn, portfolio and email links here. -->
+</p>
 
 <div align="center">
-  <a href="https://github.com/srushtisaner06-ops"><img src="https://img.shields.io/badge/GitHub-The%20Royal%20Archives-19291D?style=for-the-badge&logo=github&logoColor=B99A55" alt="GitHub" /></a>
-  <!-- Restore your existing LinkedIn and email links here. -->
-  <br/><br/>
-  <img src="assets/footer.svg" width="100%" alt="I was not given a kingdom. I am building one." />
+  <img src="assets/footer.svg" width="100%" alt="I was not given a kingdom. I am building one. Long live the code." />
 </div>

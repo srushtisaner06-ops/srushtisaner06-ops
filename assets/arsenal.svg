@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240">
+<rect x="1" y="1" width="958" height="238" rx="12" fill="#101611" stroke="#6b5e40"/>
+<g font-family="Georgia,serif" text-anchor="middle"><text x="480" y="38" font-size="22" letter-spacing="2" fill="#c6a263">THE ARMOURY</text></g>
+<g stroke="#756340" stroke-width="1"><rect x="25" y="55" width="290" height="155" rx="8" fill="#19271b"/><rect x="335" y="55" width="290" height="155" rx="8" fill="#19271b"/><rect x="645" y="55" width="290" height="155" rx="8" fill="#19271b"/></g>
+<g stroke="#c6a263" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M169 82l15 14-20 20-7-7 20-20m-19 19-12 12m4-17 13 13M480 80l17 7v16q0 10-17 19-17-9-17-19V87zM468 101l8 8 16-16M772 100l10-18h16l10 18-18 20zM772 100h36M782 82l8 18 8-18M790 100v20"/></g>
+<g font-family="Georgia,serif" text-anchor="middle"><g fill="#c6a263" font-size="17"><text x="170" y="146">PROGRAMMING</text><text x="480" y="146">WEB &amp; DATA</text><text x="790" y="146">TOOLS</text></g><g fill="#e8dcc0" font-size="15"><text x="170" y="174">Python · C · C++</text><text x="170" y="194">JavaScript</text><text x="480" y="174">HTML · CSS · React</text><text x="480" y="194">Flask · MySQL</text><text x="790" y="174">Git · GitHub</text><text x="790" y="194">Arduino</text></g></g></svg>

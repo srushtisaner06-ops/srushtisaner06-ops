@@ -1,23 +1,53 @@
-name: Serpent of Elfhame
+name: Refresh the Royal Archive
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '17 0 * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+
+concurrency:
+  group: royal-archive-${{ github.repository }}
+  cancel-in-progress: false
+
 jobs:
-  generate:
+  refresh:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate contribution snake
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Refresh local statistics and milestone cards
+        id: stats
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_court.py --login "${{ github.repository_owner }}"
+      - name: Generate the contribution serpent
+        id: serpent
+        continue-on-error: true
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: srushtisaner06-ops
-          outputs: dist/serpent.svg?color_snake=%23b99a55&color_dots=%23191f19,%2329402b,%2345683e,%237e9854,%23b99a55
-      - name: Publish animation
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/serpent.svg?palette=github-dark&color_snake=%23c6a263&color_dots=%2319231a,%2333422c,%235c7844,%23889b5a,%23c6a263
+      - name: Publish updated assets to the default branch
+        run: |
+          if [ '${{ steps.serpent.outcome }}' = 'success' ] && [ -s dist/serpent.svg ]; then
+            cp dist/serpent.svg assets/generated/serpent.svg
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/generated
+          if ! git diff --staged --quiet; then
+            git commit -m 'Update royal archive cards and serpent'
+            git push origin HEAD:${{ github.event.repository.default_branch }}
+          fi
+      - name: Report refresh errors
+        if: steps.stats.outcome != 'success' || steps.serpent.outcome != 'success'
+        run: |
+          echo 'One or more refresh steps failed. Last available assets remain in the README.'
+          exit 1
